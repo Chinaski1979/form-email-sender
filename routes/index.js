@@ -7,6 +7,7 @@ const hersoRoute = require('./herso.route');
 const tabstrRoute = require('./tabstr.route');
 const tabstrBriefRoute = require('./tabstr-brief.route');
 const junglematRoute = require('./junglemat.route');
+const uvitaInsiderRoute = require('./uvita-insider.route');
 
 const r = Router();
 
@@ -18,5 +19,6 @@ r.use('/herso', hersoRoute);
 r.use('/tabstr', tabstrRoute);
 r.use('/tabstr-brief', tabstrBriefRoute);
 r.use('/junglemat', junglematRoute);
+r.use('/uvita-insider', uvitaInsiderRoute);
 
 module.exports = r;
